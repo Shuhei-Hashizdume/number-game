@@ -1,6 +1,7 @@
+import random
 print("数字当てゲームを開始します")
-answer =7
-count =1
+answer = random.randint(1,10)
+count =0
 while True:
     user_answer = int(input("数字を入力してください"))
     count += 1
@@ -9,8 +10,7 @@ while True:
         print(str(count)+"回で成功しました!!")
         break
     elif user_answer > answer:
-        print("入力が答えより大きです")  
-        
+        print("答えの方が小さい！")        
     else:
-        print("入力が答えより小さいです")  
+        print("答えの方が大きい！！")  
            
