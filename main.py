@@ -3,7 +3,11 @@ print("数字当てゲームを開始します")
 answer = random.randint(1,10)
 count =0
 while True:
-    user_answer = int(input("1~10の数字を入力してください"))
+    try:
+        user_answer = int(input("1~10の数字を入力してください"))
+    except ValueError:
+        print("数字を入力してくだい！")  
+        continue   
     count += 1
     if user_answer == answer:
         print("正解です！")
